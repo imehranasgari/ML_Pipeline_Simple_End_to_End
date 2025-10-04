@@ -41,8 +41,8 @@ stages:
     outs:
     - path: models/model.pkl
       hash: md5
-      md5: 05b157648514d5c7532b2872e9fed09b
-      size: 394767
+      md5: e4ea7c247440b2e61ccf839aea27d5ca
+      size: 1227414
   evaluate:
     cmd: python source/evaluate.py
     deps:
@@ -52,8 +52,8 @@ stages:
       size: 23872
     - path: models/model.pkl
       hash: md5
-      md5: 05b157648514d5c7532b2872e9fed09b
-      size: 394767
+      md5: e4ea7c247440b2e61ccf839aea27d5ca
+      size: 1227414
     - path: source/evaluate.py
       hash: md5
       md5: 2506b0ac6eec71a289710efa048b3fef
