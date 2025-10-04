@@ -1,0 +1,7 @@
+dvc
+dvc-s3
+dagshub
+mlflow<3
+numpy
+pandas
+scikit-learn
